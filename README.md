@@ -164,5 +164,8 @@ If you have an opportunity, a project idea or feedback on my work, please reach 
 
 </div>
 
-
+<!-- GitHub Snake Animation -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vincey-823/Vincey-823/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+</p>
 
